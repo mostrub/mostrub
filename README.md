@@ -27,5 +27,5 @@
 </p>
 
 <p align="center">
-  <sub><strong>Selected Works:</strong> &nbsp;<a href="https://marcstrub.com">BDDB (Flagship)</a> · <a href="https://marcstrub.com">ADDA</a> · <a href="https://iiot.marcstrub.com">MQTT / EMQX Architecture</a> · <a href="https://github.com/mostrub/mcp-server-motherduck">mcp-server-motherduck</a> · <a href="https://github.com/mostrub/databao-agent">databao-agent</a> · <a href="https://github.com/mostrub/quak">quak</a></sub>
+  <sub><strong>Focus &amp; Open Source:</strong> &nbsp;<a href="https://iiot.marcstrub.com">Columnar IIoT &amp; Local AI Architecture</a> · <a href="https://github.com/mostrub/mcp-server-motherduck">mcp-server-motherduck</a> · <a href="https://github.com/mostrub/databao-agent">databao-agent</a> · <a href="https://github.com/mostrub/analytics-agent-duckdb-workshop">duckdb-workshop</a> · <a href="https://github.com/mostrub/quak">quak</a></sub>
 </p>
