@@ -19,7 +19,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=mostrub&show_icons=true&hide_border=false&bg_color=f5ebd4&title_color=a52b16&text_color=25180d&icon_color=8c5d0b&border_color=c5ab7c
+          options: username=mostrub&show_icons=true&hide_border=false&bg_color=e6e0d5&title_color=813d2a&text_color=433224&icon_color=6c5035&border_color=b8a890
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -27,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=mostrub&layout=compact&hide_border=false&bg_color=f5ebd4&title_color=a52b16&text_color=25180d&border_color=c5ab7c
+          options: username=mostrub&layout=compact&hide_border=false&bg_color=e6e0d5&title_color=813d2a&text_color=433224&border_color=b8a890
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
