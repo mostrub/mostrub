@@ -13,7 +13,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #fff;
+            fill: #25180d;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -51,13 +51,13 @@
     }
 
     .rank-circle-rim {
-      stroke: #fff;
+      stroke: #25180d;
       fill: none;
       stroke-width: 6;
       opacity: 0.2;
     }
     .rank-circle {
-      stroke: #fff;
+      stroke: #25180d;
       stroke-dasharray: 250;
       fill: none;
       stroke-width: 6;
@@ -116,10 +116,10 @@
           y="0.5"
           rx="4.5"
           height="99%"
-          stroke="#e4e2e2"
+          stroke="#c5ab7c"
           width="466"
-          fill="#0d1117"
-          stroke-opacity="0"
+          fill="#f5ebd4"
+          stroke="#c5ab7c" stroke-opacity="0.9"
         />
 
         

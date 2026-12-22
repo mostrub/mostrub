@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="920" height="220" role="img" aria-label="Four Pillars of Engineering — Codex Plate">
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7efdc"/>
+      <stop offset="100%" stop-color="#e8d6b3"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="220" rx="4" fill="url(#plate)"/>
+  <rect x="6" y="6" width="908" height="208" rx="2" fill="none" stroke="#5c432b" stroke-opacity="0.35" stroke-width="1"/>
+
+  <g transform="translate(26 24)">
+    <rect width="424" height="78" rx="2" fill="#fbf3e1" fill-opacity="0.7" stroke="#5c432b" stroke-opacity="0.24"/>
+    <line x1="0" y1="0" x2="0" y2="78" stroke="#8c5d0b" stroke-width="2.5"/>
+    <text x="16" y="26" font-family="Georgia, serif" font-style="italic" font-weight="bold" font-size="16" fill="#25180d"><tspan fill="#a52b16">a. </tspan>Telemetry &amp; Live Dynamics</text>
+    <text x="16" y="48" font-family="Georgia, serif" font-size="12.5" fill="#5c432b">MQTT / EMQX · OPC UA · PLC &amp; SCADA · Streaming Ingestion</text>
+    <text x="16" y="66" font-family="'Courier New', monospace" font-size="10" fill="#8c5d0b">Strict OT/IT isolation without losing real-time plant signals</text>
+  </g>
+
+  <g transform="translate(470 24)">
+    <rect width="424" height="78" rx="2" fill="#fbf3e1" fill-opacity="0.7" stroke="#5c432b" stroke-opacity="0.24"/>
+    <line x1="0" y1="0" x2="0" y2="78" stroke="#8c5d0b" stroke-width="2.5"/>
+    <text x="16" y="26" font-family="Georgia, serif" font-style="italic" font-weight="bold" font-size="16" fill="#25180d"><tspan fill="#a52b16">b. </tspan>Mathematics &amp; Forensic Analytics</text>
+    <text x="16" y="48" font-family="Georgia, serif" font-size="12.5" fill="#5c432b">DuckDB / DuckLake · SPC &amp; CUSUM · Time-Series · SQL Forensics</text>
+    <text x="16" y="66" font-family="'Courier New', monospace" font-size="10" fill="#8c5d0b">Proof-grounded root-cause analysis over raw production data</text>
+  </g>
+
+  <g transform="translate(26 118)">
+    <rect width="424" height="78" rx="2" fill="#fbf3e1" fill-opacity="0.7" stroke="#5c432b" stroke-opacity="0.24"/>
+    <line x1="0" y1="0" x2="0" y2="78" stroke="#8c5d0b" stroke-width="2.5"/>
+    <text x="16" y="26" font-family="Georgia, serif" font-style="italic" font-weight="bold" font-size="16" fill="#25180d"><tspan fill="#a52b16">c. </tspan>Human-Machine Interfaces</text>
+    <text x="16" y="48" font-family="Georgia, serif" font-size="12.5" fill="#5c432b">React · TypeScript · Kinetic 3D Canvases · Data Visualization</text>
+    <text x="16" y="66" font-family="'Courier New', monospace" font-size="10" fill="#8c5d0b">Calm, tactile instrument UIs built for pressure and clarity</text>
+  </g>
+
+  <g transform="translate(470 118)">
+    <rect width="424" height="78" rx="2" fill="#fbf3e1" fill-opacity="0.7" stroke="#5c432b" stroke-opacity="0.24"/>
+    <line x1="0" y1="0" x2="0" y2="78" stroke="#8c5d0b" stroke-width="2.5"/>
+    <text x="16" y="26" font-family="Georgia, serif" font-style="italic" font-weight="bold" font-size="16" fill="#25180d"><tspan fill="#a52b16">d. </tspan>Applied AI &amp; Agentic Systems</text>
+    <text x="16" y="48" font-family="Georgia, serif" font-size="12.5" fill="#5c432b">MCP Servers · Local LLMs · RAG · Verifiable Analytics Agents</text>
+    <text x="16" y="66" font-family="'Courier New', monospace" font-size="10" fill="#8c5d0b">Boundary-safe intelligence anchored strictly to verified truth</text>
+  </g>
+</svg>
