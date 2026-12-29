@@ -10,8 +10,6 @@
   <a href="https://iiot.marcstrub.com"><strong>iiot.marcstrub.com</strong> ↗</a>
   &nbsp;&nbsp;&middot;&nbsp;&nbsp;
   <a href="https://linkedin.com/in/marcstrub/"><strong>LinkedIn</strong> ↗</a>
-  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-  <a href="mailto:mstrub@icloud.com"><strong>mstrub@icloud.com</strong></a>
 </p>
 
 ---
